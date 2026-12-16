@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ankit Yadav · Portfolio</title>
+<meta name="claude:search" content="Personal developer portfolio of a computer engineering student. Animated hero of a rover scanning a tunnel for cracks, large project showcases with drawn dashboard and before-and-after metadata visuals, a build pipeline, timeline, skills grid and contact section. Dark concrete and signal-red style.">
+<meta name="description" content="Ankit Yadav: Computer Engineering student building computer vision, IoT and Python web apps. Open to remote software internships.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e8e5df,#15171a);--panel:light-dark(#fff,#1e2125);--ink:light-dark(#141414,#ece9e3);--mute:light-dark(#5a5853,#a4a19b);--line:light-dark(#d3cec6,#30343a);--acc:#e0452b;--ok:#3fbf73;--deep:#131518;--deep2:#1d2024;--dink:#ece9e3;--dmute:#a9a6a0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:12px}
+h3{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
+.lead{color:var(--mute);font-size:18px;max-width:40em;margin:0 0 40px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.mono{font-family:"JetBrains Mono",monospace;font-size:13px}
+nav{position:sticky;top:0;z-index:9;background:rgba(19,21,24,.92);backdrop-filter:blur(8px);color:var(--dink);border-bottom:1px solid #26292e}
+nav .wrap{display:flex;align-items:center;gap:22px;min-height:62px}
+nav b{font-family:"Space Grotesk";font-size:20px;margin-right:auto}
+nav b em{color:var(--acc);font-style:normal}
+nav a{text-decoration:none;color:#cfccc6;padding:10px 0}
+nav a:hover{color:#fff}
+nav .cta{background:var(--acc);color:#fff;padding:9px 16px;border-radius:6px;font-weight:600}
+@media(max-width:720px){nav .hide{display:none}}
+.hero{background:var(--deep);color:var(--dink);position:relative;overflow:hidden}
+.hero .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center;padding-top:clamp(40px,7vw,90px);padding-bottom:clamp(40px,6vw,70px)}
+@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:var(--dmute);border:1px solid #33373c;border-radius:999px;padding:6px 14px;margin-bottom:22px}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(63,191,115,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(63,191,115,0)}100%{box-shadow:0 0 0 0 rgba(63,191,115,0)}}
+.hero h1{font-size:clamp(42px,6.4vw,52px);margin:0 0 20px}
+.hero h1 span{color:var(--acc)}
+.hero p{color:#c9c6c0;max-width:34em;font-size:17.5px;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:7px;font-weight:600;text-decoration:none;border:1.5px solid #4a4e54;color:var(--dink);transition:.2s}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{transform:translateY(-2px);border-color:var(--acc)}
+.scene{position:relative}
+.scene svg{width:100%;height:auto;display:block}
+.beam{transform-origin:262px 290px;animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+.box{animation:blink 5s infinite}
+@keyframes blink{0%,40%{opacity:0}48%,92%{opacity:1}100%{opacity:0}}
+.rover{animation:roll 5s ease-in-out infinite}
+@keyframes roll{0%,100%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
+.stats{background:var(--deep2);color:var(--dink);border-top:1px solid #2a2d32}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.stats .wrap>div{padding:26px 10px 26px 0}
+.stats b{display:block;font-family:"Space Grotesk";font-size:clamp(32px,4.5vw,46px);line-height:1;color:#fff}
+.stats span{color:var(--dmute);font-size:14.5px}
+@media(max-width:640px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{padding:clamp(64px,9vw,110px) 0}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(64px,9vw,110px)}
+.feature:last-child{margin-bottom:0}
+.feature.flip .vis{order:-1}
+@media(max-width:900px){.feature{grid-template-columns:minmax(0,1fr)}.feature.flip .vis{order:0}}
+.kicker{display:inline-block;font-size:14px;font-weight:600;color:var(--acc);margin-bottom:12px}
+.feature p{margin:0 0 16px}
+.feature ul{list-style:none;padding:0;margin:0 0 22px}
+.feature li{padding:9px 0 9px 26px;border-top:1px solid var(--line);position:relative}
+.feature li::before{content:"";position:absolute;left:4px;top:18px;width:9px;height:9px;background:var(--acc);border-radius:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chips span{font-size:13.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+.links{display:flex;gap:14px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:7px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);transition:.2s}
+.links a.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.links a:hover{transform:translateY(-2px)}
+.vis{background:var(--deep);border-radius:14px;padding:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.vis svg{width:100%;height:auto;display:block;border-radius:8px}
+.pipe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:0 0 22px}
+.pipe div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 8px;font-size:12px;overflow-wrap:anywhere;position:relative}
+.pipe b{display:block;font-size:12px;color:var(--acc)}
+@media(max-width:640px){.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.tl{position:relative;margin:10px 0 0;padding:0;list-style:none}
+.tl::before{content:"";position:absolute;left:clamp(90px,14vw,150px);top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:clamp(90px,14vw,150px) minmax(0,1fr);gap:28px;padding:0 0 30px;position:relative}
+.tl li::after{content:"";position:absolute;left:calc(clamp(90px,14vw,150px) - 6px);top:8px;width:14px;height:14px;border-radius:50%;background:var(--acc);border:3px solid var(--panel)}
+.tl time{font-family:"Space Grotesk";font-weight:700;font-size:18px;padding-right:20px}
+.tl h4{margin:0 0 4px;font-size:18px}
+.tl p{margin:0;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.sk{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+.sk h4{margin:0 0 12px;font-size:17px}
+.sk .chips{margin:0}
+.sk .chips span{background:var(--bg)}
+.contact{background:var(--acc);color:#fff}
+.contact h2{font-size:clamp(40px,7vw,52px);max-width:14em}
+.contact p{font-size:18px;max-width:34em;opacity:.95;margin:16px 0 30px}
+.clist{display:flex;flex-wrap:wrap;gap:12px}
+.clist a{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:7px;background:#fff;color:#141414;text-decoration:none;font-weight:600;transition:.2s}
+.clist a.o{background:transparent;color:#fff;border:1.5px solid #fff}
+.clist a:hover{transform:translateY(-2px)}
+footer{background:var(--deep);color:#8d8a85;font-size:14px;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>ankit<em>.</em>yadav</b><a class="hide" href="#work">Work</a><a class="hide" href="#journey">Journey</a><a class="hide" href="#skills">Skills</a><a class="cta" href="#contact">Hire me</a></div></nav>
+
+<header class="hero"><div class="wrap top">
+ <div>
+  <span class="pill"><i></i>Open to remote internships · Pune, India</span>
+  <h1>I build software that <span>sees</span> what others miss.</h1>
+  <p>I'm Ankit, a Computer Engineering student who turns cameras, sensors and Python into working products. A rover that finds cracks in tunnel walls. A web app that finds what your files secretly leak.</p>
+  <div class="btns">
+   <a class="btn main" href="#work">See my work ↓</a>
+   <a class="btn" href="Ankit_Yadav_Resume.pdf">Resume</a>
+   <a class="btn" href="https://github.com/ankitryadav7">GitHub</a>
+  </div>
+ </div>
+ <div class="scene">
+ <svg viewBox="0 0 560 400" role="img" aria-label="A small rover in a tunnel sweeps its camera beam across the ceiling and boxes a crack in red">
+  <defs><linearGradient id="bm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff7e8" stop-opacity=".4"/><stop offset="1" stop-color="#fff7e8" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#e0452b" stop-opacity=".18"/><stop offset="1" stop-color="#e0452b" stop-opacity="0"/></radialGradient></defs>
+  <rect width="560" height="400" fill="url(#glow)"/>
+  <path d="M20 400 V210 A260 200 0 0 1 540 210 V400 Z" fill="#25282d"/>
+  <path d="M46 400 V214 A234 178 0 0 1 514 214 V400 Z" fill="#363a40"/>
+  <g stroke="#25282d" stroke-width="3" fill="none"><path d="M46 300 H514"/><path d="M90 122 L118 148"/><path d="M470 122 L442 148"/><path d="M280 36 V62"/><path d="M158 66 L170 92"/><path d="M402 66 L390 92"/></g>
+  <g fill="#f4c56a"><circle cx="70" cy="250" r="4"/><circle cx="490" cy="250" r="4"/></g>
+  <path d="M232 94 l10 14 -6 10 14 16 -4 12 10 14" stroke="#0f1012" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M248 134 l14 4" stroke="#0f1012" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M352 120 l8 10 -3 9 7 8" stroke="#0f1012" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+  <polygon class="beam" points="262,290 214,150 310,150" fill="url(#bm)"/>
+  <g class="box"><rect x="216" y="84" width="64" height="86" fill="none" stroke="#e0452b" stroke-width="3"/>
+   <rect x="216" y="64" width="124" height="20" fill="#e0452b"/>
+   <text x="223" y="78" font-family="JetBrains Mono,monospace" font-size="11" fill="#fff">CRACK · SEVERE</text></g>
+  <rect x="56" y="356" width="448" height="8" fill="#55595f"/>
+  <g class="rover">
+   <rect x="196" y="300" width="132" height="40" rx="6" fill="#d9d5ce"/>
+   <rect x="196" y="300" width="132" height="10" rx="4" fill="#e0452b"/>
+   <rect x="252" y="280" width="20" height="22" rx="3" fill="#131518"/>
+   <circle cx="262" cy="289" r="5" fill="#9fd3ff"/>
+   <rect x="210" y="316" width="52" height="14" rx="2" fill="#131518"/>
+   <text x="215" y="327" font-family="JetBrains Mono,monospace" font-size="9" fill="#3fbf73">46.5 cm</text>
+   <g fill="#0f1012"><circle cx="216" cy="346" r="13"/><circle cx="308" cy="346" r="13"/></g>
+   <g fill="#8d8a85"><circle cx="216" cy="346" r="5"/><circle cx="308" cy="346" r="5"/></g>
+  </g>
+ </svg>
+ </div>
+</div>
+<div class="stats"><div class="wrap">
+ <div><b>2</b><span>projects built and running</span></div>
+ <div><b>15+</b><span>REST endpoints written</span></div>
+ <div><b>~100K</b><span>visitors to a site I ran</span></div>
+ <div><b>8.06</b><span>CGPA, B.Tech CE</span></div>
+</div></div>
+</header>
+
+<section id="work"><div class="wrap">
+ <h2 class="rv">Selected work</h2>
+ <p class="lead rv">Two projects, both end to end: hardware or files in, useful answers out.</p>
+
+ <div class="feature rv">
+  <div>
+   <span class="kicker">Computer vision · IoT · Final-year project</span>
+   <h3>Autonomous Tunnel Inspection Rover</h3>
+   <p>Metro tunnels are still checked by hand, at night, in a few hours. This 4WD rover drives through the tunnel, scans the ceiling, and logs every crack with its exact position. Tested on a scaled prototype tunnel.</p>
+   <div class="pipe mono">
+    <div><b>01</b>Camera</div><div><b>02</b>CLAHE</div><div><b>03</b>Black-hat</div><div><b>04</b>Contours</div><div><b>05</b>SQLite</div><div><b>06</b>Dashboard</div>
+   </div>
+   <ul>
+    <li>OpenCV crack detector with Minor / Moderate / Severe grading.</li>
+    <li>Arduino wheel encoders send position at 10 Hz over USB serial.</li>
+    <li>Multithreaded Flask backend, 15+ REST endpoints, live MJPEG video.</li>
+    <li>Crack-growth comparison between two inspection runs.</li>
+   </ul>
+   <div class="chips"><span>Python</span><span>OpenCV</span><span>Flask</span><span>SQLite</span><span>Arduino C++</span><span>JavaScript</span><span>Raspberry Pi</span></div>
+   <div class="links"><a class="p" href="https://github.com/ankitryadav7">View code</a></div>
+  </div>
+  <div class="vis" aria-hidden="true">
+   <svg viewBox="0 0 600 400">
+    <rect width="600" height="400" fill="#181a1e"/>
+    <rect x="0" y="0" width="600" height="34" fill="#202328"/>
+    <circle cx="18" cy="17" r="5" fill="#e0452b"/><circle cx="34" cy="17" r="5" fill="#f4c56a"/><circle cx="50" cy="17" r="5" fill="#3fbf73"/>
+    <text x="80" y="22" font-family="JetBrains Mono" font-size="12" fill="#a9a6a0">localhost:5050 · rover dashboard</text>
+    <g font-family="Inter" fill="#ece9e3">
+     <rect x="16" y="48" width="134" height="70" rx="8" fill="#22252a"/><text x="28" y="70" font-size="11" fill="#a9a6a0">Distance</text><text x="28" y="102" font-size="24" font-weight="700">46.5 cm</text>
+     <rect x="160" y="48" width="134" height="70" rx="8" fill="#22252a"/><text x="172" y="70" font-size="11" fill="#a9a6a0">Cracks</text><text x="172" y="102" font-size="24" font-weight="700" fill="#e0452b">7</text>
+     <rect x="304" y="48" width="134" height="70" rx="8" fill="#22252a"/><text x="316" y="70" font-size="11" fill="#a9a6a0">Vision</text><text x="316" y="102" font-size="24" font-weight="700">28 FPS</text>
+     <rect x="448" y="48" width="136" height="70" rx="8" fill="#22252a"/><text x="460" y="70" font-size="11" fill="#a9a6a0">Status</text><text x="460" y="102" font-size="16" font-weight="700" fill="#3fbf73">SCANNING</text>
+    </g>
+    <rect x="16" y="130" width="300" height="190" rx="8" fill="#0d0e10"/>
+    <rect x="16" y="130" width="300" height="190" rx="8" fill="#3a3e44" opacity=".5"/>
+    <path d="M140 160 l12 18 -8 12 16 20 -5 14 12 18 -4 16" stroke="#0d0e10" stroke-width="4" fill="none"/>
+    <rect x="124" y="152" width="58" height="134" fill="none" stroke="#e0452b" stroke-width="2.5"/>
+    <text x="124" y="147" font-family="JetBrains Mono" font-size="10" fill="#e0452b">SURFACE CRACK (Severe)</text>
+    <text x="26" y="310" font-family="JetBrains Mono" font-size="10" fill="#3fbf73">● LIVE · 640×480</text>
+    <rect x="328" y="130" width="256" height="190" rx="8" fill="#22252a"/>
+    <text x="340" y="152" font-family="Inter" font-size="12" font-weight="600" fill="#ece9e3">Defect log</text>
+    <g font-family="JetBrains Mono" font-size="10.5" fill="#c9c6c0">
+     <text x="340" y="180">#7  46.5 cm</text><rect x="470" y="170" width="54" height="15" rx="3" fill="#e0452b" opacity=".25"/><text x="476" y="181" fill="#ff8a75">Severe</text>
+     <text x="340" y="206">#6  38.2 cm</text><rect x="470" y="196" width="62" height="15" rx="3" fill="#f4c56a" opacity=".2"/><text x="476" y="207" fill="#f4c56a">Moderate</text>
+     <text x="340" y="232">#5  31.0 cm</text><rect x="470" y="222" width="44" height="15" rx="3" fill="#4fc1e0" opacity=".2"/><text x="476" y="233" fill="#7fd3ea">Minor</text>
+     <text x="340" y="258">#4  22.7 cm</text><rect x="470" y="248" width="62" height="15" rx="3" fill="#f4c56a" opacity=".2"/><text x="476" y="259" fill="#f4c56a">Moderate</text>
+     <text x="340" y="284">#3  14.9 cm</text><rect x="470" y="274" width="44" height="15" rx="3" fill="#4fc1e0" opacity=".2"/><text x="476" y="285" fill="#7fd3ea">Minor</text>
+    </g>
+    <rect x="16" y="334" width="568" height="50" rx="8" fill="#22252a"/>
+    <rect x="30" y="356" width="540" height="8" rx="4" fill="#33373c"/>
+    <rect x="30" y="356" width="338" height="8" rx="4" fill="#3fbf73"/>
+    <g fill="#e0452b"><circle cx="90" cy="360" r="5"/><circle cx="170" cy="360" r="5"/><circle cx="250" cy="360" r="5"/><circle cx="330" cy="360" r="6"/></g>
+    <text x="30" y="350" font-family="Inter" font-size="10" fill="#a9a6a0">Tunnel progress · 63%</text>
+   </svg>
+  </div>
+ </div>
+
+ <div class="feature flip rv">
+  <div>
+   <span class="kicker">Privacy · Web app · Live</span>
+   <h3>PrivacyLens</h3>
+   <p>Every photo you share can carry your exact GPS location and phone model. Every Word or PDF file can carry your name and edit history. PrivacyLens shows you that hidden data, then removes it.</p>
+   <ul>
+    <li>Strips metadata from images, PDFs and DOCX files.</li>
+    <li>Blurs faces and number plates with OpenCV's YuNet DNN.</li>
+    <li>Processes files in memory and re-inspects the output to prove it is clean.</li>
+    <li>REST API with Swagger docs, Docker image and pytest tests.</li>
+   </ul>
+   <div class="chips"><span>FastAPI</span><span>OpenCV</span><span>Pillow</span><span>pypdf</span><span>Docker</span><span>pytest</span><span>Render</span></div>
+   <div class="links"><a class="p" href="https://privacylens-8z1y.onrender.com">Try live demo</a><a href="https://github.com/ankitryadav7/PrivacyLens">View code</a></div>
+  </div>
+  <div class="vis" aria-hidden="true">
+   <svg viewBox="0 0 600 400">
+    <rect width="600" height="400" fill="#181a1e"/>
+    <g font-family="Inter">
+     <rect x="16" y="16" width="276" height="368" rx="10" fill="#22252a"/>
+     <text x="32" y="44" font-size="13" font-weight="700" fill="#ece9e3">photo.jpg · before</text>
+     <rect x="32" y="58" width="244" height="110" rx="6" fill="#3a3e44"/>
+     <circle cx="120" cy="104" r="20" fill="#c9a888"/><rect x="100" y="126" width="40" height="42" rx="10" fill="#5b6b7e"/>
+     <g font-family="JetBrains Mono" font-size="11">
+      <text x="32" y="196" fill="#a9a6a0">GPS</text><text x="120" y="196" fill="#ff8a75">18.5308, 73.8478</text>
+      <text x="32" y="222" fill="#a9a6a0">Device</text><text x="120" y="222" fill="#ff8a75">Pixel 7 Pro</text>
+      <text x="32" y="248" fill="#a9a6a0">Taken</text><text x="120" y="248" fill="#ff8a75">2026-11-02 21:14</text>
+      <text x="32" y="274" fill="#a9a6a0">Software</text><text x="120" y="274" fill="#ff8a75">HDR+ 1.0</text>
+      <text x="32" y="300" fill="#a9a6a0">Faces</text><text x="120" y="300" fill="#ff8a75">1 visible</text>
+     </g>
+     <rect x="32" y="326" width="244" height="40" rx="6" fill="#e0452b" opacity=".18"/>
+     <text x="46" y="351" font-size="13" font-weight="700" fill="#ff8a75">5 privacy risks found</text>
+     <path d="M296 200 h12" stroke="#e0452b" stroke-width="3"/><path d="M304 192 l10 8 -10 8" stroke="#e0452b" stroke-width="3" fill="none"/>
+     <rect x="318" y="16" width="266" height="368" rx="10" fill="#22252a"/>
+     <text x="334" y="44" font-size="13" font-weight="700" fill="#ece9e3">photo_clean.jpg · after</text>
+     <rect x="334" y="58" width="234" height="110" rx="6" fill="#3a3e44"/>
+     <rect x="400" y="80" width="44" height="48" fill="#7a7f87"/>
+     <g fill="#8d929a"><rect x="400" y="80" width="11" height="12"/><rect x="422" y="92" width="11" height="12"/><rect x="411" y="104" width="11" height="12"/><rect x="433" y="116" width="11" height="12"/></g>
+     <rect x="402" y="126" width="40" height="42" rx="10" fill="#5b6b7e"/>
+     <g font-family="JetBrains Mono" font-size="11" fill="#6f737a">
+      <text x="334" y="196">GPS</text><text x="420" y="196">removed</text>
+      <text x="334" y="222">Device</text><text x="420" y="222">removed</text>
+      <text x="334" y="248">Taken</text><text x="420" y="248">removed</text>
+      <text x="334" y="274">Software</text><text x="420" y="274">removed</text>
+      <text x="334" y="300">Faces</text><text x="420" y="300">blurred</text>
+     </g>
+     <rect x="334" y="326" width="234" height="40" rx="6" fill="#3fbf73" opacity=".18"/>
+     <text x="348" y="351" font-size="13" font-weight="700" fill="#3fbf73">Clean · 0 risks left</text>
+    </g>
+   </svg>
+  </div>
+ </div>
+</div></section>
+
+<section class="alt" id="journey"><div class="wrap">
+ <h2 class="rv">Journey so far</h2>
+ <p class="lead rv">From blogs and calculators to robots and APIs.</p>
+ <ol class="tl rv">
+  <li><time>2023</time><div><h4>Started B.Tech, Computer Engineering</h4><p>G H Raisoni College of Engineering and Management, Pune. CGPA 8.06 / 10.</p></div></li>
+  <li><time>2024–25</time><div><h4>Web Developer &amp; Content Writer, themohmayasamachar.in</h4><p>Six months building calculators and other online tools with WordPress, HTML and JavaScript, writing articles and handling SEO. The site reached about 100,000 visitors.</p></div></li>
+  <li><time>2026</time><div><h4>HackWithInfy Round 2 · Avishkar</h4><p>Qualified for Round 2 of Infosys' national coding contest, and represented my college at Savitribai Phule Pune University's Avishkar research convention.</p></div></li>
+  <li><time>2026</time><div><h4>Built the tunnel inspection rover and PrivacyLens</h4><p>One hardware-plus-vision system, one deployed web app with tests and Docker.</p></div></li>
+  <li><time>Now</time><div><h4>Preparing for GATE CSE 2027</h4><p>Going deep on algorithms, operating systems, DBMS and networks, and looking for a remote internship.</p></div></li>
+ </ol>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <h2 class="rv">Toolbox</h2>
+ <p class="lead rv">What I reach for, grouped by the kind of problem.</p>
+ <div class="grid" id="sk"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <h2>Have an internship or a hard problem? Let's talk.</h2>
+ <p>Looking for a remote role in computer vision, Python backend or IoT. I reply within a day.</p>
+ <div class="clist">
+  <a href="mailto:ankitryadav7@gmail.com">✉ ankitryadav7@gmail.com</a>
+  <a class="o" href="https://linkedin.com/in/ankitryadav7">LinkedIn</a>
+  <a class="o" href="https://github.com/ankitryadav7">GitHub</a>
+  <a class="o" href="Ankit_Yadav_Resume.pdf">Resume PDF</a>
+ </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Ankit Yadav · Pune, India</span><span>English · Hindi · Marathi</span></div></footer>
+
+<script>
+{
+ const sk=[["Languages",["Python","C++","Java","SQL","JavaScript"]],["Computer vision",["OpenCV","NumPy","Pillow","YuNet DNN"]],["Backend and web",["FastAPI","Flask","REST APIs","HTML","Tailwind CSS","WordPress"]],["IoT and embedded",["Arduino","Raspberry Pi","Serial comms","Motor drivers","Encoders"]],["Ship and test",["Git","GitHub","Docker","pytest","Render","Linux","SQLite"]],["CS fundamentals",["DSA","Algorithms","OOP","Operating systems","DBMS","Networks"]]];
+ document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div class="sk rv"><h4>${h}</h4><div class="chips">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+ const els=document.querySelectorAll('.rv');
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))}else els.forEach(e=>e.classList.add('in'));
+}
+</script>
+</body>
+</html>
